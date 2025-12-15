@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Weilai Fashion Shop">
+    <meta name="keywords" content="Fashion, Clothing, Shop, Weilai">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>商城 | 浙江薇采贸易有限公司</title> <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700;800;900&display=swap"
+    rel="stylesheet">
+
+    <link rel="stylesheet" href="css/bootstrap.min.css" type="text/css">
+    <link rel="stylesheet" href="css/font-awesome.min.css" type="text/css">
+    <link rel="stylesheet" href="css/elegant-icons.css" type="text/css">
+    <link rel="stylesheet" href="css/magnific-popup.css" type="text/css">
+    <link rel="stylesheet" href="css/nice-select.css" type="text/css">
+    <link rel="stylesheet" href="css/owl.carousel.min.css" type="text/css">
+    <link rel="stylesheet" href="css/slicknav.min.css" type="text/css">
+    <link rel="stylesheet" href="css/style.css" type="text/css">
+
+    <style>
+        :root {
+            --accent-color: #e53637;
+            --contrast-color: #ffffff;
+            --heading-color: #111111;
+            --default-color: #b7b7b7;
+        }
+        
+        #pagination {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            padding: 0;
+            margin-top: 40px;
+        }
+        
+        #pagination .page-link {
+            border: none;
+            color: #111;
+            font-size: 16px;
+            font-weight: 700;
+            margin-right: 20px;
+            text-decoration: none;
+            width: 30px; 
+            height: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        #pagination .page-link:hover {
+            color: var(--accent-color);
+        }
+    </style>
+</head>
+
+<body>
+    <div id="preloder">
+        <div class="loader"></div>
+    </div>
+
+    <header class="header">
+        <div class="header__top">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6 col-md-7">
+                        <div class="header__top__left">
+                            <p>全场包邮，7天无理由退换货保障。</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-md-5">
+                        <div class="header__top__right">
+                            <div class="header__top__links">
+                                <a href="#">常见问题</a>
+                            </div>
+                            <div class="header__top__hover">
+                                <span>CNY <i class="arrow_carrot-down"></i></span>
+                                <ul>
+                                    <li>CNY</li>
+                                    <li>USD</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-3">
+                    <div class="header__logo">
+                        <a href="./index.html"><img src="img/Gemini_Generated_Image_kt25jlkt25jlkt25.png" alt=""></a>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6">
+                    <nav class="header__menu mobile-menu">
+                        <ul>
+                            <li><a href="./index.html">首页</a></li> <li class="active"><a href="./shop.html">商城</a></li> <li><a href="#">关于我们</a>
+                                <ul class="dropdown">
+                                    <li><a href="./about.html">公司简介</a></li>
+                                    <li><a href="./terms.html">使用条款</a></li> 
+                                    <li><a href="./privacy.html">隐私政策</a></li>
+                                    <li><a href="./shipping.html">发货与配送政策</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="./contact.html">联系我们</a></li> </ul>
+                    </nav>
+                </div>
+            </div>
+            <div class="canvas__open"><i class="fa fa-bars"></i></div>
+        </div>
+    </header>
+
+    <section class="breadcrumb-option">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="breadcrumb__text">
+                        <h4>商城</h4> <div class="breadcrumb__links">
+                            <a href="./index.html">首页</a>
+                            <span>所有商品</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <section class="shop spad">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-3">
+                        <div class="shop__sidebar">
+                            <div class="shop__sidebar__search">
+                                <form action="#">
+                                    <input type="text" placeholder="搜索商品...">
+                                    <button type="submit"><span class="icon_search"></span></button>
+                                </form>
+                            </div>
+                            <div class="shop__sidebar__accordion">
+                                <div class="accordion" id="accordionExample">
+                                    <div class="card">
+                                        <div class="card-heading">
+                                            <a data-toggle="collapse" data-target="#collapseOne">商品分类</a>
+                                        </div>
+                                        <div id="collapseOne" class="collapse show" data-parent="#accordionExample">
+                                            <div class="card-body">
+                                                <div class="shop__sidebar__categories">
+                                                    <ul class="nice-scroll">
+                                                        <li><a href="#" onclick="currentCategory='配饰'; currentPage=1; renderProducts(1); return false;">时尚配饰</a></li>
+                                                        <li><a href="#" onclick="currentCategory='休闲套装'; currentPage=1; renderProducts(1); return false;">休闲套装</a></li>
+                                                        <li><a href="#" onclick="currentCategory='潮流上装'; currentPage=1; renderProducts(1); return false;">潮流上装</a></li>
+                                                        <li><a href="#" onclick="currentCategory='精选下装'; currentPage=1; renderProducts(1); return false;">精选下装</a></li>
+                                                        <li><a href="#" onclick="currentCategory='all'; currentPage=1; renderProducts(1); return false;">所有商品</a></li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-9">
+                        <div class="shop__product__option">
+                            <div class="row">
+                                <div class="col-lg-6 col-md-6 col-sm-6">
+                                    <div class="shop__product__option__left">
+                                        <p>显示商品列表</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row" id="product-list">
+                            </div>
+
+                        <div class="row">
+                            <div class="col-lg-12">
+                                <ul class="product__pagination" id="pagination">
+                                    </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="footer__about">
+                        <div class="footer__logo">
+                            <a href="#"><img src="img/Gemini_Generated_Image_kt25jlkt25jlkt25.png" alt=""></a>
+                        </div>
+                        <p>浙江薇采贸易有限公司致力于为现代男士提供高品质、设计独特的时尚单品。</p>
+                    </div>
+                </div>
+                <div class="col-lg-2 offset-lg-1 col-md-3 col-sm-6">
+                    <div class="footer__widget">
+                        <h6>购物指南</h6>
+                        <ul>
+                            <li><a href="shop.html">服装专区</a></li>
+                            <li><a href="shop.html">潮流鞋靴</a></li>
+                            <li><a href="shop.html">精致配饰</a></li>
+                            <li><a href="shop.html">折扣专区</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-3 col-sm-6">
+                    <div class="footer__widget">
+                        <h6>客户服务</h6>
+                        <ul>
+                            <li><a href="#">联系我们</a></li>
+<li><a href="./shipping.html">物流配送</a></li> <!-- 1. Shipping Policy -->
+<li><a href="./terms.html">使用条款</a></li> <!-- 2. Terms of Use -->
+<li><a href="./privacy.html">隐私政策</a></li> <!-- 3. Privacy Policy -->
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 offset-lg-1 col-md-6 col-sm-6">
+                    <div class="footer__widget">
+                        <h6>订阅潮流资讯</h6>
+                        <div class="footer__newslatter">
+                            <p>第一时间获取新品发布及优惠信息！</p>
+                            <form action="#">
+                                <input type="text" placeholder="请输入您的邮箱">
+                                <button type="submit"><span class="icon_mail_alt"></span></button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-12 text-center">
+                    <div class="footer__copyright__text">
+                        <p>版权所有 © 2024 保留所有权利 | 浙江薇采贸易有限公司</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/jquery-3.3.1.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/jquery.nice-select.min.js"></script>
+    <script src="js/jquery.nicescroll.min.js"></script>
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <script src="js/jquery.countdown.min.js"></script>
+    <script src="js/jquery.slicknav.js"></script>
+    <script src="js/mixitup.min.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/allproduct.js"></script> 
+    <script src="js/product.js"></script> 
+</body>
+
+</html>
